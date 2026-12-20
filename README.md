@@ -1,4 +1,4 @@
-# Pqyne
+# Payne
 
 Systems, backend, and AI security developer working with **Rust** and **Python**.
 
