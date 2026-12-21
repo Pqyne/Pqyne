@@ -1,4 +1,4 @@
-# Pqyne
+﻿# Pqyne
 
 ### Projects
 
@@ -6,7 +6,7 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Pqyne/Rukh">
-        <img src="assets/icons/rukh.svg" width="24" height="24" align="absmiddle" alt="Rukh" />
+        <img src="assets/icons/rukh.png" width="24" height="24" align="absmiddle" alt="Rukh" />
         <b>Rukh</b>
       </a>
       <br/><br/>
