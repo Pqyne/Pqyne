@@ -10,7 +10,7 @@
         <b>Rukh</b>
       </a>
       <br/><br/>
-      Fast offline <b>Desktop chess analyzer</b> written in Rust (egui) with game review, Smart Analysis, Opening Explorer, and AI coach.
+      Desktop chess analyzer written in Rust.
       <br/><br/>
       <a href="https://github.com/Pqyne/Rukh">Source</a>
     </td>
@@ -20,7 +20,7 @@
         <b>rukh-engine</b>
       </a>
       <br/><br/>
-      Standalone <b>UCI chess engine</b> in Rust featuring FastBoard bitboards, Lazy SMP, PVS, LMR, and NNUE core.
+      Chess engine written in Rust.
       <br/><br/>
       <a href="https://github.com/Pqyne/rukh-engine">Source</a>
     </td>
@@ -32,7 +32,7 @@
         <b>rukh-nnue</b>
       </a>
       <br/><br/>
-      Compact quantized <b>NNUE chess evaluation network</b> in Rust built on shakmaty.
+      Small neural network that scores chess positions.
       <br/><br/>
       <a href="https://github.com/Pqyne/rukh-nnue">Source</a>
     </td>
@@ -42,7 +42,7 @@
         <b>Tamerlane Chess</b>
       </a>
       <br/><br/>
-      <b>11x10 Tamerlane Chess</b> web platform and custom AI engine.
+      Web game for Tamerlane Chess with a built-in opponent.
       <br/><br/>
       <a href="https://github.com/Pqyne/tamerlane-chess">Source</a>
     </td>
@@ -54,7 +54,7 @@
         <b>Vault</b>
       </a>
       <br/><br/>
-      Offline <b>desktop password and notes manager</b> built with React and Rust.
+      Desktop app for storing passwords and notes.
       <br/><br/>
       <a href="https://github.com/Pqyne/Vault">Source</a>
     </td>
@@ -64,7 +64,7 @@
         <b>agent-firewall</b>
       </a>
       <br/><br/>
-      <b>Command safety guard</b> for AI coding agents — blocks destructive shell commands.
+      Tool that checks shell commands before AI tools run them.
       <br/><br/>
       <a href="https://github.com/Pqyne/agent-firewall">Source</a>
     </td>
@@ -76,7 +76,7 @@
         <b>ai-hulud-guard</b>
       </a>
       <br/><br/>
-      Scans AI coding agent config files for <b>prompt injection</b> and unsafe patterns.
+      Tool that checks AI assistant instruction files for harmful commands.
       <br/><br/>
       <a href="https://github.com/Pqyne/ai-hulud-guard">Source</a>
     </td>
@@ -86,7 +86,7 @@
         <b>candle-cpu-fast</b>
       </a>
       <br/><br/>
-      Local <b>CPU LLM inference</b> using huggingface/candle with AVX2 optimization.
+      Scripts for running language models on a CPU.
       <br/><br/>
       <a href="https://github.com/Pqyne/candle-cpu-fast">Source</a>
     </td>
@@ -98,7 +98,7 @@
         <b>llm-bench-cpu</b>
       </a>
       <br/><br/>
-      <b>Benchmarks Ollama and LM Studio</b> LLMs on CPU with tokens/sec metrics.
+      Tool that measures how fast local language models run on a CPU.
       <br/><br/>
       <a href="https://github.com/Pqyne/llm-bench-cpu">Source</a>
     </td>
@@ -108,7 +108,7 @@
         <b>ecommerce-api</b>
       </a>
       <br/><br/>
-      <b>E-commerce REST API</b> built with FastAPI and SQLAlchemy.
+      Backend service for products and customer orders.
       <br/><br/>
       <a href="https://github.com/Pqyne/ecommerce-api">Source</a>
     </td>
@@ -120,7 +120,7 @@
         <b>auth-rbac-service</b>
       </a>
       <br/><br/>
-      <b>Authentication and RBAC service</b> with FastAPI, SQLAlchemy, and JWT.
+      Backend service for user login and permissions.
       <br/><br/>
       <a href="https://github.com/Pqyne/auth-rbac-service">Source</a>
     </td>
@@ -130,7 +130,7 @@
         <b>booking-ticketing-system</b>
       </a>
       <br/><br/>
-      <b>Event booking and seat reservation API</b> with FastAPI and SQLAlchemy.
+      Backend service for booking events and reserving seats.
       <br/><br/>
       <a href="https://github.com/Pqyne/booking-ticketing-system">Source</a>
     </td>
